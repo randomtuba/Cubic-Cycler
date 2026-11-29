@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_button_menu",
-    "path":"sprites/spr_button_menu/spr_button_menu.yy",
+    "name":"spr_button_menu_1",
+    "path":"sprites/spr_button_menu_1/spr_button_menu_1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -229,6 +229,7 @@
     {"id":{"name":"spr_break_particle","path":"sprites/spr_break_particle/spr_break_particle.yy",},},
     {"id":{"name":"spr_button_back","path":"sprites/spr_button_back/spr_button_back.yy",},},
     {"id":{"name":"spr_button_cubert","path":"sprites/spr_button_cubert/spr_button_cubert.yy",},},
+    {"id":{"name":"spr_button_menu_1","path":"sprites/spr_button_menu_1/spr_button_menu_1.yy",},},
     {"id":{"name":"spr_button_menu","path":"sprites/spr_button_menu/spr_button_menu.yy",},},
     {"id":{"name":"spr_button","path":"sprites/spr_button/spr_button.yy",},},
     {"id":{"name":"spr_buzzer","path":"sprites/spr_buzzer/spr_buzzer.yy",},},
