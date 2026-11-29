@@ -69,8 +69,8 @@
   "isDnd":false,
   "layers":[
     {"$GMRTileLayer":"","%Name":"Gravity_Up","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Gravity_Up","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":40,"SerialiseWidth":64,"TileCompressedData":[
-          -2145,-2147483648,2,10,12,-62,-2147483648,2,26,28,-197,-2147483648,1,10,-8,11,1,12,-54,-2147483648,1,
-          18,-8,19,1,20,-54,-2147483648,1,18,-8,19,1,20,-14,-2147483648,
+          -2145,-2147483648,-2,0,-62,-2147483648,2,2,4,-197,-2147483648,1,10,-8,11,1,12,-54,-2147483648,1,18,-8,
+          19,1,20,-54,-2147483648,1,18,-8,19,1,20,-14,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tileset_gravity_up","path":"tilesets/tileset_gravity_up/tileset_gravity_up.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Gravity_Left","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Gravity_Left","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":40,"SerialiseWidth":64,"TileCompressedData":[
           -84,-2147483648,2,10,12,-62,-2147483648,2,18,20,-62,-2147483648,2,18,20,-17,-2147483648,2,10,12,-43,
