@@ -127,6 +127,11 @@ function collision_snap(max_push = 24) {
 		
 	if (!_overlapping || _blocked_somewhere) { return }
 	
+	// don't activate when touching a conveyor
+	if (pos.hit_left_conveyor || pos.hit_right_conveyor
+	|| pos.hit_up_conveyor || pos.hit_down_conveyor
+	|| conveyor_buffer > 0) { return }
+	
 	// push cubert out from the floor
 	for (var _dist = 1; _dist <= max_push; _dist++) {
 		// offsets based on gravity direction
