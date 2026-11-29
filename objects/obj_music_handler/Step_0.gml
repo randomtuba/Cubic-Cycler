@@ -5,7 +5,8 @@ if (!audio_is_playing(song)) {
 	song_ended = true
 }
 
-if (song_ended && !game_done) {
+if (song_ended && !game_done && room != rm_unknown) {
+	if (audio_is_playing(sfx_unknown)) audio_stop_all()
 	song_timer++
 	if (song_timer > 3 * sec) {
 		song_ended = false

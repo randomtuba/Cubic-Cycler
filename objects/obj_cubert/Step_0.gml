@@ -208,7 +208,15 @@ else if (x < 0) {
 if (y > room_height) {
     if (!should_screenwrap()) {
         global.level_y++
-		if (global.level_y >= array_length(_map)) global.level_y = 0
+		if (global.level_y >= array_length(_map)) {
+			if (room == rm2_airlock) {
+				audio_stop_all()
+				audio_play_sound(sfx_unknown, 100, true, global.music_vol)
+				room_goto(rm_unknown)
+			} else {
+				global.level_y = 0
+			}
+		}
 		if (room_index_bounded(global.level_x, global.level_y)) {
 			global.buttons_pressed = []
 			room_goto(_map[global.level_y][global.level_x])

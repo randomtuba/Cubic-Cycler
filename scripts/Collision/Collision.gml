@@ -119,6 +119,7 @@ function MapContact(_map) constructor {
 
 /// @desc Returns whether screenwrapping is active
 function should_screenwrap() {
+	if (room == rm_unknown) return true
 	if (string_starts_with(room_get_name(room), "rm2")) {
 		return global.pedestal_active
 	} else {
