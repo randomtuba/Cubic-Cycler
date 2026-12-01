@@ -14,6 +14,7 @@ if (keyboard_check_pressed(vk_f11) || keyboard_check_pressed(vk_f4)) {
 	}
 }
 
+	
 // Disable generators quickly (DEBUG TOOL)
 if (global.debug && keyboard_check_pressed(vk_backspace)){
 	var status = global.generators_destroyed_map[global.level_x][global.level_y];

@@ -16,3 +16,6 @@ if (global.debug) {
 		draw_text(16, 16, "\n\n\n\n\n\n\n\ncubert y = " + string(_cub.y));
 	}
 }
+
+
+

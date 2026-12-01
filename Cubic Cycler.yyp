@@ -44,7 +44,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Cubic Cycler",
   "resources":[
@@ -83,6 +83,7 @@
     {"id":{"name":"obj_pushbox","path":"objects/obj_pushbox/obj_pushbox.yy",},},
     {"id":{"name":"obj_savemenu","path":"objects/obj_savemenu/obj_savemenu.yy",},},
     {"id":{"name":"obj_slicer_particle","path":"objects/obj_slicer_particle/obj_slicer_particle.yy",},},
+    {"id":{"name":"obj_speedrun_timer","path":"objects/obj_speedrun_timer/obj_speedrun_timer.yy",},},
     {"id":{"name":"obj_spike_low","path":"objects/obj_spike_low/obj_spike_low.yy",},},
     {"id":{"name":"obj_spikeball","path":"objects/obj_spikeball/obj_spikeball.yy",},},
     {"id":{"name":"obj_spikes","path":"objects/obj_spikes/obj_spikes.yy",},},
