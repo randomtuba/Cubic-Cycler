@@ -1,4 +1,4 @@
-var _no_back = (room == rm_mainmenu || room == rm_controls || room == rm_winscreen || room == rm_unknown);
+var _no_back = (room == rm_mainmenu || room == rm_controls || room == rm_winscreen || room == rm_unknown || room == rm_cubecheck);
 
 if (_no_back || !global.use_background) {
 	draw_set_colour(_no_back ? c_black : make_colour_rgb(131, 175, 178));
