@@ -11,7 +11,7 @@ value_setter = function(){
 	global.music_vol = value;
 	with (obj_music_handler) { audio_sound_gain(song, global.music_vol, 100); }
 } //to be modified in instance creation (or not)
-pause_menu_func = function(_hover){return;} //to be modified in instance creation (or not)
+pause_menu_func = function(_hover, _click){return;} //to be modified in instance creation (or not)
 
 image_xscale_start = image_xscale;
 image_yscale_start = image_yscale;
@@ -20,6 +20,16 @@ image_yscale_start = image_yscale;
 //functions in question
 function pause_menu_hidespr(_hover, _click){ image_alpha = 0; }
 
+function pause_menu_detect_input_mode(_hover, _click){
+	image_alpha = 0;
+	if (global.gamepad) {
+		//innerText = "GAMEPAD";
+		innerSpr = controller_xboxone;
+	} else {
+		innerSpr = keyboard_outline;
+		//innerText = "KEYBOARD & MOUSE";
+	}
+};
 function puase_menu_controls_hover(_hover, _click) {
 	sprite_index = spr_menubacking_NOT;
 	if (_hover && instance_exists(global.pause_menu)) {
