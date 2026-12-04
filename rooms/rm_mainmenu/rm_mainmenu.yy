@@ -31,6 +31,7 @@
     {"name":"inst_2E796FB","path":"rooms/rm_mainmenu/rm_mainmenu.yy",},
     {"name":"inst_1CEEA0FC","path":"rooms/rm_mainmenu/rm_mainmenu.yy",},
     {"name":"inst_CA84899","path":"rooms/rm_mainmenu/rm_mainmenu.yy",},
+    {"name":"inst_3168977","path":"rooms/rm_mainmenu/rm_mainmenu.yy",},
   ],
   "isDnd":false,
   "layers":[
