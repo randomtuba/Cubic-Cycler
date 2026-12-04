@@ -17,13 +17,6 @@ function checkpoint_read_file(_savefile = global.savefile) {
 	global.checkpoint_y = variable_struct_exists(_data, "y") ? _data.y : 0;
 	global.checkpoint_level_gravity = variable_struct_exists(_data, "gravity") ? _data.gravity : 270;
 
-	// cubecheck (checks for an invalid save)
-	if ((global.actsaved != 0 && global.actsaved != 1 && global.actsaved != 2) || !room_exists(global.checkpoint_room)) {
-		room_goto(rm_cubecheck)
-		instance_destroy(obj_cubert)
-		return false;
-	}
-	
 	// held here until checkpoint_restore_progress() is called
 	global.checkpoint_progress = {
 		generators: variable_struct_exists(_data, "generators") ? _data.generators : undefined,

@@ -54,11 +54,9 @@ function pause_menu_savefile(_hover) {
 	if (mouse_check_button_pressed(mb_left) && _hover) {
 		if (global.savefile != value) { global.savefile = value; }
 		else {
-			var _success = checkpoint_read_file();
-			if (_success) {
-				with(obj_cubert) { apply_current_checkpoint(); }
-				checkpoint_restore_progress()
-			}
+			checkpoint_read_file();
+			with(obj_cubert) { apply_current_checkpoint(); }
+			checkpoint_restore_progress()
 		}
 	}
 }

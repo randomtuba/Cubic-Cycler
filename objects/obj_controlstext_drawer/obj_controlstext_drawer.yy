@@ -1,13 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_cubert_sleep",
-  "eventList":[],
+  "%Name":"obj_controlstext_drawer",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"obj_cubert_sleep",
+  "name":"obj_controlstext_drawer",
   "overriddenProperties":[],
   "parent":{
-    "name":"WorldElements",
-    "path":"folders/Objects/WorldElements.yy",
+    "name":"Objects_simple_UI",
+    "path":"folders/Objects_simple_UI.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,10 +29,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_cubert_sleep",
-    "path":"sprites/spr_cubert_sleep/spr_cubert_sleep.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

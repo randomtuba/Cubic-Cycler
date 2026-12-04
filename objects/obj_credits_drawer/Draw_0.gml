@@ -86,7 +86,7 @@ if (_timer >= 37 && _timer < 43) {
 	draw_set_halign(fa_left)
 	draw_text(10, 150, "Rayan")
 	draw_text(10, 180, "Matthew")
-	draw_text(10, 210, "Splattercup")
+	draw_text(10, 210, "splashypen")
 	draw_text(10, 240, "MinusTheOlas")
 	draw_text(10, 270, "RedBoi")
 	draw_text(10, 300, "Schleiden")
