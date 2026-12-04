@@ -44,9 +44,11 @@ switch (room) {
 	case rm2_camera_intro:
 		draw_set_halign(fa_left)
 		draw_text(500, 300, "Press E at a pedestal to lock\nand unlock the screen!\n\nPress M to toggle minimap.");
+	break
 	case rm_cubecheck:
 		draw_set_halign(fa_center)
 		draw_text(room_width / 2, 480, "Your save is corrupted; go to your local app data and delete the JSON files.")
+	break
 }
 
 if (keyboard_check(vk_anykey)) { global.gamepad = false; }
