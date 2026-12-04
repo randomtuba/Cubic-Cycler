@@ -18,28 +18,29 @@ image_yscale_start = image_yscale;
 
 
 //functions in question
-function pause_menu_hidespr(_hover){ image_alpha = 0; }
+function pause_menu_hidespr(_hover, _click){ image_alpha = 0; }
 
-function puase_menu_controls_hover(_hover) {
+function puase_menu_controls_hover(_hover, _click) {
 	sprite_index = spr_menubacking_NOT;
 	if (_hover && instance_exists(global.pause_menu)) {
 		global.pause_menu.alarm[0] = 5;
 		global.pause_menu.image_index_value = value;
 	}
 }
-function pause_menu_credits(_hover){
-	if (mouse_check_button_pressed(mb_left) && _hover) {
-		
+function pause_menu_credits(_hover, _click){
+	if (_click && _hover) {
+		//todo
 	}
 }
-function pause_menu_go_to_menu(_hover){
-	if (mouse_check_button_pressed(mb_left) && _hover) {
+function pause_menu_go_to_menu(_hover, _click){
+	if (_click && _hover) {
+		//todo
 		//with (obj_cubert) { instance_destroy(); }
 		//room_goto(rm_mainmenu);
 	}
 }
-function pause_menu_teleport_act(_hover) {
-	if (mouse_check_button_pressed(mb_left) && _hover) {
+function pause_menu_teleport_act(_hover, _click) {
+	if (_click && _hover) {
 		if (room == rm_mainmenu || room == rm_controls) {
 			with (obj_music_handler) { audio_stop_sound(song) }
 			room_goto(rm_tut_top_left);
@@ -49,8 +50,11 @@ function pause_menu_teleport_act(_hover) {
 		}
 	}
 }
-function pause_menu_savefile(_hover) {
+function pause_menu_savefile(_hover, _click) {
 	var _exists = file_exists(game_save_id + "checkpoint" + string(value) + ".json");
+	
+	//override click cuz NO continuous input allowed
+	_click = mouse_check_button_pressed(mb_left) || gamepad_button_check_pressed(0, gp_face1);
 	if (global.savefile == value) {
 		innerText = _exists ? "LOAD" : "EMPTY";
 		image_index = 3+_hover;
@@ -59,7 +63,7 @@ function pause_menu_savefile(_hover) {
 		image_index = 2*_hover;
 	}
 	
-	if (mouse_check_button_pressed(mb_left) && _hover) {
+	if (_click && _hover) {
 		if (global.savefile != value) { global.savefile = value; }
 		else {
 			checkpoint_read_file();
@@ -68,17 +72,27 @@ function pause_menu_savefile(_hover) {
 		}
 	}
 }
-function pause_menu_slider_func(_hover) {
+function pause_menu_slider_func(_hover, _click) {
 	if (abs(1-progress_k) > 0.025) { return; }
 
+	var _mx = device_mouse_x_to_gui(0);
+	var _my = device_mouse_y_to_gui(0);
+
+	if (gamepad_is_connected(0) && global.gamepad) {
+		_mx = (global.cam_size[0])*(0.5+0.5*gamepad_axis_value(0, gp_axisrh))
+		_my = (global.cam_size[1])*(0.5+0.5*gamepad_axis_value(0, gp_axisrv))
+	}
+
+	//override click cuz this takes continuous input
+	_click = mouse_check_button(mb_left) || gamepad_button_check(0, gp_face1) || gamepad_button_value(0, gp_shoulderr) > 0.5 || gamepad_button_value(0, gp_shoulderrb) > 0.5;
 	value = clamp(value, 0, 1);
-	if (mouse_check_button(mb_left) && _hover) {
-		var p = (mouse_x - camera_get_view_x(view_camera[7]) - (bbox_left+8)) / (bbox_right-bbox_left-16)
+	if (_click && _hover) {
+		var p = (_mx - (bbox_left+8)) / (bbox_right-bbox_left-16)
 		value = lerp(value, p, 0.5);
 		value_setter();
 	}
 	
-	draw_set_color(_hover ? (mouse_check_button(mb_left) ? c_blue : c_aqua) : c_lime);
+	draw_set_color(_hover ? (_click ? c_blue : c_aqua) : c_lime);
 	draw_set_alpha(image_alpha);
 	
 	var _w = (bbox_right-8)-(bbox_left+8);
