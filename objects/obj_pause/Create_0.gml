@@ -4,6 +4,7 @@ hover_k = 0;
 
 innerText = "";
 innerSpr = -1; //overrides menu spr
+image_index_value = 0; //for main pause menu
 
 value = 0.8;
 value_setter = function(){
@@ -18,7 +19,14 @@ image_yscale_start = image_yscale;
 
 //functions in question
 function pause_menu_hidespr(_hover){ image_alpha = 0; }
- 
+
+function puase_menu_controls_hover(_hover) {
+	sprite_index = spr_menubacking_NOT;
+	if (_hover && instance_exists(global.pause_menu)) {
+		global.pause_menu.alarm[0] = 5;
+		global.pause_menu.image_index_value = value;
+	}
+}
 function pause_menu_credits(_hover){
 	if (mouse_check_button_pressed(mb_left) && _hover) {
 		

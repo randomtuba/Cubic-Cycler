@@ -4,7 +4,7 @@ draw_set_font(ImposingFont)
 progress_k = lerp(progress_k, progress, 0.10);
 if (progress_k >= 2-0.02) { progress = 0; progress_k = 0; }
 
-if (keyboard_check_pressed(vk_enter)) {
+if (keyboard_check_pressed(vk_enter) || gamepad_button_check_released(0, gp_start)) {
 	if (progress == 1) { progress = 2; }
 	else { progress_k = 0; progress = 1; }
 }
@@ -17,7 +17,7 @@ var _mx = device_mouse_x_to_gui(0);
 var _my = device_mouse_y_to_gui(0);
 var _hover = _mx > bbox_left+8 && _mx < (bbox_right-8) && _my > bbox_top && _my < bbox_bottom;
 hover_k = lerp(hover_k, _hover, 0.5);
-if (global.pause_menu == self) { image_index = 0; }
+if (global.pause_menu == self) { image_index = image_index_value; }
 
 draw_circle(mouse_x - camera_get_view_x(view_camera[7]), mouse_y - camera_get_view_y(view_camera[7]), 5, true);
 
@@ -37,6 +37,7 @@ if (instance_exists(global.pause_menu) && global.pause_menu.id != id) {
 
 var _x = lerp(bbox_left, bbox_right, 0.5);
 var _y = lerp(bbox_top, bbox_bottom, 0.5);
+if (global.pause_menu == self) { image_index = image_index_value; }
 if (innerSpr == -1) { draw_self(); }
 else { draw_sprite_ext(innerSpr, 0, _x, _y, 1, 1, image_angle, c_white, image_alpha); }
 image_index = 2*_hover;

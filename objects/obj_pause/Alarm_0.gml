@@ -1,0 +1,1 @@
+with (global.pause_menu) { image_index_value = 0; } 

@@ -12,7 +12,7 @@ if (lose_state) {
 }
 
 var _cannot_move = immobile || global.pause_menu.image_alpha > 0.2
-if ((keyboard_check_pressed(ord("R")) || gamepad_button_check_pressed(0, gp_start)) && !_cannot_move) { restart(); return; }
+if ((keyboard_check_pressed(ord("R"))) && !_cannot_move) { restart(); return; }
 
 #endregion Loss State
 

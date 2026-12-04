@@ -1,4 +1,4 @@
-var _press = ((keyboard_check(vk_tab) || gamepad_button_check(0, gp_select)) && room != rm_mainmenu && room != rm_controls);
+var _press = ((keyboard_check(vk_tab) || gamepad_button_check(0, gp_select)) && room != rm_mainmenu && room != rm_controls && !global.pause_menu.progress);
 enabled = (enabled && (enable_k < 0.95 || _press)) || (_press && !enabled && enable_k < 0.35); //kind of withhold your command until it finishes moving
 enable_k = lerp(enable_k, enabled, 0.2);
 

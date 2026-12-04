@@ -44,7 +44,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Cubic Cycler",
   "resources":[
@@ -267,6 +267,7 @@
     {"id":{"name":"spr_menubacking_bigback","path":"sprites/spr_menubacking_bigback/spr_menubacking_bigback.yy",},},
     {"id":{"name":"spr_menubacking_minimap_screen_2","path":"sprites/spr_menubacking_minimap_screen_2/spr_menubacking_minimap_screen_2.yy",},},
     {"id":{"name":"spr_menubacking_minimap_screen","path":"sprites/spr_menubacking_minimap_screen/spr_menubacking_minimap_screen.yy",},},
+    {"id":{"name":"spr_menubacking_NOT","path":"sprites/spr_menubacking_NOT/spr_menubacking_NOT.yy",},},
     {"id":{"name":"spr_menubacking","path":"sprites/spr_menubacking/spr_menubacking.yy",},},
     {"id":{"name":"spr_moving_platform","path":"sprites/spr_moving_platform/spr_moving_platform.yy",},},
     {"id":{"name":"spr_music_icon","path":"sprites/spr_music_icon/spr_music_icon.yy",},},
