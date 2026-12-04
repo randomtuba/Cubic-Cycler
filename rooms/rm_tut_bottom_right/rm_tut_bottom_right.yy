@@ -29,7 +29,7 @@
   "name":"rm_tut_bottom_right",
   "parent":{
     "name":"Tutorial",
-    "path":"folders/Rooms/Tutorial.yy",
+    "path":"folders/Rooms/Menus/Tutorial.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

@@ -66,9 +66,11 @@ function pause_menu_savefile(_hover, _click) {
 	if (_click && _hover) {
 		if (global.savefile != value) { global.savefile = value; }
 		else {
-			checkpoint_read_file();
-			with(obj_cubert) { apply_current_checkpoint(); }
-			checkpoint_restore_progress()
+			var _success = checkpoint_read_file();
+			if (_success) {
+				with(obj_cubert) { apply_current_checkpoint(); }
+				checkpoint_restore_progress()
+			}
 		}
 	}
 }
