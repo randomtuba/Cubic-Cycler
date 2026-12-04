@@ -20,6 +20,8 @@ function checkpoint_read_file(_savefile = global.savefile) {
 	// cubecheck (checks for an invalid save)
 	if ((global.actsaved != 0 && global.actsaved != 1 && global.actsaved != 2) || !room_exists(global.checkpoint_room)) {
 		room_goto(rm_cubecheck)
+		audio_stop_all()
+		audio_play_sound(mus_cubic_halls, 100, true, global.music_vol)
 		instance_destroy(obj_cubert)
 		return false;
 	}
