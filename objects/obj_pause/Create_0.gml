@@ -77,6 +77,7 @@ function pause_menu_savefile(_hover, _click) {
 		if (global.savefile != value) { global.savefile = value; }
 		else {
 			var _success = checkpoint_read_file();
+			show_debug_message(_success)
 			if (_success) {
 				with(obj_cubert) { apply_current_checkpoint(); }
 				checkpoint_restore_progress()

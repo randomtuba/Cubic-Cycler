@@ -12,8 +12,8 @@
   "name":"obj_pause",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects_control",
-    "path":"folders/Objects_control.yy",
+    "name":"Objects_simple_UI",
+    "path":"folders/Objects_simple_UI.yy",
   },
   "parentObjectId":null,
   "persistent":true,
