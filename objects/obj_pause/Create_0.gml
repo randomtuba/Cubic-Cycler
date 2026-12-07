@@ -44,7 +44,6 @@ function pause_menu_credits(_hover, _click){
 }
 function pause_menu_go_to_menu(_hover, _click){
 	if (_click && _hover) {
-		checkpoint_write_file()
 		game_restart()
 	}
 }
