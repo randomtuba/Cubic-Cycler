@@ -10,7 +10,7 @@ function run_button_menu(_x = x) {
 		global.actsaved = 0;
 		global.checkpoint_id = -1;
 		global.checkpoint_level_gravity = 270;
-		with (obj_cubert) { gravity_direction = 270; }
+		with (obj_cubert) { gravity_direction = 270; immobile = false; visible = true }
 		room_goto(rm_tut_top_left)
 		checkpoint_reset_progress()
 	}

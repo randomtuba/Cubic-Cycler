@@ -6,7 +6,8 @@ rotation = 0;
 x_scale = 0.5;
 y_scale = 0.5;
 collisions = []; update_collisions();
-immobile = false
+immobile = true
+visible = false
 
 // lose state
 lose_state = false
@@ -45,6 +46,7 @@ function restart() {
 }
 
 function apply_current_checkpoint() {
+	visible = true
 	if (global.checkpoint_id == -1) {
 		if (global.act == 1) {
 			room_goto(rm_start)

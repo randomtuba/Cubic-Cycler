@@ -44,9 +44,8 @@ function pause_menu_credits(_hover, _click){
 }
 function pause_menu_go_to_menu(_hover, _click){
 	if (_click && _hover) {
-		//todo
-		//with (obj_cubert) { instance_destroy(); }
-		//room_goto(rm_mainmenu);
+		checkpoint_write_file()
+		game_restart()
 	}
 }
 function pause_menu_teleport_act(_hover, _click) {
@@ -77,9 +76,11 @@ function pause_menu_savefile(_hover, _click) {
 		if (global.savefile != value) { global.savefile = value; }
 		else {
 			var _success = checkpoint_read_file();
-			show_debug_message(_success)
 			if (_success) {
-				with(obj_cubert) { apply_current_checkpoint(); }
+				if (room == rm_controls) {
+					with (obj_music_handler) { audio_stop_sound(song) }
+				}
+				with(obj_cubert) { immobile = false; apply_current_checkpoint(); }
 				checkpoint_restore_progress()
 			}
 		}
