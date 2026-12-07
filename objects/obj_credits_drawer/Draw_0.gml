@@ -47,7 +47,7 @@ if (_timer >= 19 && _timer < 25) {
 if (_timer >= 25 && _timer < 31) {
 	draw_set_font(BigFont)
 	draw_set_halign(fa_center)
-	draw_text(room_width / 2, 100, "Composers")
+	draw_text(room_width / 2, 100, "Sound Designers")
 	draw_set_font(MainFont)
 	draw_set_halign(fa_left)
 	draw_text(10, 150, "spinningtrain")
@@ -55,6 +55,7 @@ if (_timer >= 25 && _timer < 31) {
 	draw_text(10, 210, "Enixma")
 	draw_text(10, 240, "yiran")
 	draw_text(10, 270, "randomtuba")
+	draw_text(10, 300, "freesound.org")
 	draw_set_halign(fa_right)
 	draw_text(room_width - 10, 150, "Music")
 	draw_text(room_width - 10, 180, "Music, SFX")

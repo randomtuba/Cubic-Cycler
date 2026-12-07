@@ -2,6 +2,10 @@ var _press = ((keyboard_check(vk_tab) || gamepad_button_check(0, gp_select)) && 
 enabled = (enabled && (enable_k < 0.95 || _press)) || (_press && !enabled && enable_k < 0.35); //kind of withhold your command until it finishes moving
 enable_k = lerp(enable_k, enabled, 0.2);
 
+if (keyboard_check_pressed(vk_tab)) {
+	audio_play_sound(sfx_map_swoosh, 0, false, global.sfx_vol)
+}
+
 var _mx = device_mouse_x_to_gui(0);
 var _my = device_mouse_y_to_gui(0);
 
