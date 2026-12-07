@@ -10,7 +10,7 @@
   "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.5127211,
+  "duration":1.0384581,
   "exportDir":"",
   "name":"sfx_tesseract_place",
   "parent":{

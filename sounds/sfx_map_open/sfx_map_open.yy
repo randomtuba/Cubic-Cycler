@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"sfx_map_swoosh",
+  "%Name":"sfx_map_open",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":3,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.5309297,
+  "duration":0.61537415,
   "exportDir":"",
-  "name":"sfx_map_swoosh",
+  "name":"sfx_map_open",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"sfx_map_swoosh.wav",
+  "soundFile":"sfx_map_open.wav",
   "volume":1.0,
 }
