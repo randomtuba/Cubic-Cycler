@@ -28,6 +28,7 @@ if (instance_exists(global.map_holder_pausemenu_obj) && global.map_holder_pausem
 
 	view_yport[6] = global.cam_size[1]*3/4;
 	view_hport[6] = global.cam_size[1]/4;
+	
 } else {
 	view_visible[6] = false;
 }

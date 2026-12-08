@@ -4,7 +4,7 @@ draw_set_font(ImposingFont)
 progress_k = lerp(progress_k, progress, 0.10);
 if (progress_k >= 2-0.02) { progress = 0; progress_k = 0; }
 
-if (keyboard_check_pressed(vk_enter) || gamepad_button_check_released(0, gp_start)) {
+if (keyboard_check_pressed(vk_escape) || keyboard_check_pressed(vk_enter) || gamepad_button_check_released(0, gp_start)) {
 	if (progress == 1) { progress = 2; }
 	else { progress_k = 0; progress = 1; }
 }
