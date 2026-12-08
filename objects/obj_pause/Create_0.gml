@@ -39,7 +39,8 @@ function puase_menu_controls_hover(_hover, _click) {
 }
 function pause_menu_credits(_hover, _click){
 	if (_click && _hover) {
-		//todo
+		instance_destroy(obj_cubert)
+		room_goto(rm_credits);
 	}
 }
 function pause_menu_go_to_menu(_hover, _click){

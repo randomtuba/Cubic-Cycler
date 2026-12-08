@@ -1,6 +1,5 @@
 var _timer = credits_timer / sec
 if (all_at_once_mode) {
-	
 	var h = 3; var g = 17; var p = 20;
 	draw_set_font(BigFont)
 	draw_set_halign(fa_center)
