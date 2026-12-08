@@ -45,9 +45,9 @@ function restart() {
 		
 }
 
-function apply_current_checkpoint() {
+function apply_current_checkpoint(_force_og_position = false) {
 	visible = true
-	if (global.checkpoint_id == -1) {
+	if (global.checkpoint_id == -1 || _force_og_position) {
 		if (global.act == 1) {
 			room_goto(rm_start)
 			global.level_x = 2

@@ -105,6 +105,7 @@
     {"id":{"name":"rm_awkward","path":"rooms/rm_awkward/rm_awkward.yy",},},
     {"id":{"name":"rm_climb","path":"rooms/rm_climb/rm_climb.yy",},},
     {"id":{"name":"rm_controls","path":"rooms/rm_controls/rm_controls.yy",},},
+    {"id":{"name":"rm_credits","path":"rooms/rm_credits/rm_credits.yy",},},
     {"id":{"name":"rm_cubecheck","path":"rooms/rm_cubecheck/rm_cubecheck.yy",},},
     {"id":{"name":"rm_doubledown","path":"rooms/rm_doubledown/rm_doubledown.yy",},},
     {"id":{"name":"rm_fall","path":"rooms/rm_fall/rm_fall.yy",},},
@@ -399,6 +400,7 @@
     {"roomId":{"name":"rm_winscreen","path":"rooms/rm_winscreen/rm_winscreen.yy",},},
     {"roomId":{"name":"rm_unknown","path":"rooms/rm_unknown/rm_unknown.yy",},},
     {"roomId":{"name":"rm_cubecheck","path":"rooms/rm_cubecheck/rm_cubecheck.yy",},},
+    {"roomId":{"name":"rm_credits","path":"rooms/rm_credits/rm_credits.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

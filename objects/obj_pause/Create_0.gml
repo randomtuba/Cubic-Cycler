@@ -48,15 +48,15 @@ function pause_menu_go_to_menu(_hover, _click){
 	}
 }
 function pause_menu_teleport_act(_hover, _click) {
-	if (_click && _hover) {
-		if (room == rm_mainmenu || room == rm_controls) {
-			with (obj_music_handler) { audio_stop_sound(song) }
-			room_goto(rm_tut_top_left);
-		} else {
+	var not_ok_room = room == rm_mainmenu || room == rm_controls;
+	if (value <= global.actmax && !not_ok_room) {
+		if (_click && _hover) {
 			global.act = value;
 			actPlus();
+			with (obj_cubert) { apply_current_checkpoint(true); }
 		}
-	}
+		innerSpr = -1;
+	} else { innerSpr = -2; }
 }
 function pause_menu_savefile(_hover, _click) {
 	var _exists = file_exists(game_save_id + "checkpoint" + string(value) + ".json");

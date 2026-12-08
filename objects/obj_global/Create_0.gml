@@ -98,6 +98,7 @@ global.act3_map = [
 
 // stores current act
 global.act = 0
+global.actmax = 0
 global.actsaved = 0
 global.savefile = 1
 

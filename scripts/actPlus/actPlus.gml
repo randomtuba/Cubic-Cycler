@@ -48,6 +48,7 @@ function actPlus(){
 			global.level_y = 3
 			room_goto(rm2_camera_intro)
 		}
+		global.actmax = max(global.actmax, global.act)
 		
 		// unfreeze cubert
 		with (obj_cubert) { immobile = false }

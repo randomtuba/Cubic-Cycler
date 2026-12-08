@@ -3,7 +3,8 @@ depth = 10094
 
 function run_button_menu(_x = x) {
 	if (_x > 690) {
-		room_goto(rm_controls)
+		//room_goto(rm_controls)
+		room_goto(rm_credits)
 	} else {
 		with (obj_music_handler) { audio_stop_sound(song) }
 		global.act = 0;
