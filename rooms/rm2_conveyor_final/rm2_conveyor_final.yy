@@ -6,7 +6,6 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_27CF69A4_1","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_67D4908E","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_3082C9A2","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_63B99479","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
@@ -30,7 +29,6 @@
     {"name":"inst_541911B3","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_54A808D6","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_2C368885","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
-    {"name":"inst_5C2C830D","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_588E8E55","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_6D07CCE8","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
     {"name":"inst_9327DDE","path":"rooms/rm2_conveyor_final/rm2_conveyor_final.yy",},
@@ -302,7 +300,6 @@
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_27CF69A4_1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_27CF69A4_1","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1904.0,"y":560560.0,},
         {"$GMRInstance":"v4","%Name":"inst_67D4908E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_67D4908E","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":560.0,"y":208.0,},
         {"$GMRInstance":"v4","%Name":"inst_3082C9A2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3082C9A2","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":592.0,"y":208.0,},
         {"$GMRInstance":"v4","%Name":"inst_63B99479","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_63B99479","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":624.0,"y":208.0,},
@@ -367,10 +364,6 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"propertyId":{"name":"direction","path":"objects/obj_conveyor/obj_conveyor.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Direction.Up",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"propertyId":{"name":"visual_type","path":"objects/obj_conveyor/obj_conveyor.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"ConveyorVisualType.End_Right",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":272.0,"y":848.0,},
-        {"$GMRInstance":"v4","%Name":"inst_5C2C830D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":true,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5C2C830D","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"propertyId":{"name":"direction","path":"objects/obj_conveyor/obj_conveyor.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Direction.Down",},
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"propertyId":{"name":"visual_type","path":"objects/obj_conveyor/obj_conveyor.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"ConveyorVisualType.Center",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":112.0,"y":912.0,},
         {"$GMRInstance":"v4","%Name":"inst_588E8E55","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_588E8E55","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"propertyId":{"name":"direction","path":"objects/obj_conveyor/obj_conveyor.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Direction.Down",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_conveyor","path":"objects/obj_conveyor/obj_conveyor.yy",},"propertyId":{"name":"visual_type","path":"objects/obj_conveyor/obj_conveyor.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"ConveyorVisualType.Center",},
@@ -1020,6 +1013,7 @@
           -15,0,1,17,-6,0,-5,-2147483648,-5,0,-3,-2147483648,-2,0,1,18,-7,19,1,20,-9,0,9,52,11,36,37,34,36,37,
           11,34,-13,11,4,36,37,34,36,-18,19,3,37,11,36,-7,19,1,20,-4,0,6,18,37,11,36,37,36,-53,19,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tileset_block","path":"tilesets/tileset_block/tileset_block.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4288519275,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm2_conveyor_final",
   "parent":{

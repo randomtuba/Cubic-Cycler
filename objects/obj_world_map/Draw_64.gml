@@ -40,12 +40,11 @@ if (enable_k > 0) {
 		for(var j = 0; j<array_length(_map); j++){
 			
 			var _level_beat = global.generators_destroyed_map[j][i];
+			if(_map == global.act2_map){ _level_beat  = global.room_explored_map[j][i]; }
+			
 			var _is_current_level = (global.level_x == j && global.level_y == i);
 			draw_set_color(_level_beat ? c_lime : c_red)
-			if(_map == global.act2_map){
-				draw_set_color(global.room_explored_map[j][i] ? c_lime : c_red)
-			}
-			if(_map != global.act2_map || _map == global.act2_map && get_level_map()[i][j] != -1){
+			if(_map != global.act2_map || _map == global.act2_map && get_level_map()[i][j] != -1) {
 				draw_rectangle(_x,_y, _x + gap,_y +gap*ratio,false);
 			}
 			

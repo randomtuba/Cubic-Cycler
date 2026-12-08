@@ -36,6 +36,18 @@ function checkpoint_read_file(_savefile = global.savefile) {
 
 	return true;
 }
+function checkpoint_delete(_savefile = global.savefile) {
+	var _path = game_save_id + "checkpoint"+string(_savefile)+".json";
+
+	if (!file_exists(_path)) return false;
+
+	//var _file = file_text_open_read(_path);
+	//var _json = file_text_read_string(_file);
+	//file_text_close(_file);
+	
+	file_delete(_path);
+	return true;
+}
 
 // load act progress
 function checkpoint_restore_progress() {
