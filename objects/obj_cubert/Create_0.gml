@@ -30,7 +30,7 @@ was_grounded = false
 function restart() {
 	apply_current_checkpoint();
 	
-	show_debug_message("===== CUBERT DEATH =====");
+	/* show_debug_message("===== CUBERT DEATH =====");
 	show_debug_message("X: " + string(x));
 	show_debug_message("Y: " + string(y));
 	show_debug_message("RESTART CALLED");
@@ -41,7 +41,7 @@ function restart() {
 	show_debug_message("Level Y: " + string(global.checkpoint_level_y));
 	show_debug_message("Player X: " + string(global.checkpoint_x));
 	show_debug_message("Player Y: " + string(global.checkpoint_y));
-	show_debug_message("Gravity: " + string(global.checkpoint_level_gravity));
+	show_debug_message("Gravity: " + string(global.checkpoint_level_gravity)); */
 		
 }
 

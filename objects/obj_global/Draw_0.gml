@@ -69,8 +69,8 @@ if (global.camera_3d_progress > 0 || keyboard_check_pressed(ord("Q"))) {
 	}
 }
 
-if (keyboard_check_pressed(vk_f1)) { room_goto(rm3_test_2); global.act = 3; actPlus(); }
-if (keyboard_check_pressed(vk_f2)) { room_goto(rm3_test); global.act = 3; actPlus(); }
+// if (keyboard_check_pressed(vk_f1)) { room_goto(rm3_test_2); global.act = 3; actPlus(); }
+// if (keyboard_check_pressed(vk_f2)) { room_goto(rm3_test); global.act = 3; actPlus(); }
 
 
 
