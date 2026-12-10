@@ -129,3 +129,25 @@ function pause_menu_slider_func(_hover, _click) {
 	draw_set_alpha(1);
 	
 }
+
+function pause_menu_fullscreen(_hover, _click) {
+	if (!_click || !_hover) return;
+	
+	if (window_get_fullscreen()) {
+		window_set_fullscreen(false);
+		window_set_size(1024, 640)
+		window_center()
+		return
+	} else {
+		window_set_fullscreen(true);
+		window_set_size(display_get_width(), display_get_height())
+		window_center()
+		return
+	}
+}
+
+function pause_menu_speedrun(_hover, _click) {
+	if (!_click || !_hover) return;
+	
+	global.speedrunStarted = !global.speedrunStarted
+}

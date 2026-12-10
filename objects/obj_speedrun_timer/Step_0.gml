@@ -8,6 +8,6 @@ if (keyboard_check_pressed(vk_f6) && room == rm_mainmenu){
 	
 }
 //starts upon entering act tutorial
-if(global.speedrunStarted == true && (global.act == 0||global.act == 1||global.act == 2) && !(room== rm_mainmenu || room== rm_controls || room == rm_winscreen)) {
-	global.speedrunTimer += delta_time / 1000000;
+if((global.act == 0||global.act == 1||global.act == 2) && !(room== rm_mainmenu || room== rm_controls || room == rm_winscreen)) {
+	global.speedrunTimer += 1 / sec;
 }
