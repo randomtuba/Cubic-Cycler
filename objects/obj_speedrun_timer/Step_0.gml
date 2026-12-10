@@ -3,7 +3,7 @@
 if (keyboard_check_pressed(vk_f6) && room == rm_mainmenu){
 	
 	global.speedrunStarted = true;
-	show_debug_message("speedrunTimer started,enter Act 1 to begin run");
+	show_debug_message("speedrunTimer started, enter Act 1 to begin run");
 	
 	
 }

@@ -38,18 +38,30 @@ function puase_menu_controls_hover(_hover, _click) {
 	}
 }
 function pause_menu_credits(_hover, _click){
-	if (_click && _hover) {
-		instance_destroy(obj_cubert)
-		room_goto(rm_credits);
+	if (room != rm_credits) {
+		if (_click && _hover) {
+			with (obj_cubert) { instance_destroy() }
+			room_goto(rm_credits);
+		}
+		innerText = "Credits";
+	} else {
+		if (_click && _hover) {
+			with (obj_button_back) { press(); }
+		}
+		innerText = "Return";
 	}
 }
 function pause_menu_go_to_menu(_hover, _click){
-	if (_click && _hover) {
-		game_restart()
-	}
+	if (room != rm_credits && room != rm_mainmenu) {
+		if (_click && _hover) {
+			with (obj_cubert) { instance_destroy(); }
+			room_goto(rm_mainmenu);
+		}
+		innerSpr = -1;
+	} else { innerSpr = -2; }
 }
 function pause_menu_teleport_act(_hover, _click) {
-	var not_ok_room = room == rm_mainmenu || room == rm_controls;
+	var not_ok_room = room == rm_mainmenu || room == rm_controls || room == rm_credits;
 	if (value <= global.actmax && !not_ok_room) {
 		if (_click && _hover) {
 			global.act = value;

@@ -26,6 +26,8 @@ font_enable_effects(BigFont, true, {
 
 randomize()
 
+if (instance_number(obj_global) > 1) { instance_destroy(); return; }
+
 depth += 100;
 timer = 0;
 
@@ -99,6 +101,7 @@ global.act3_map = [
 // stores current act
 global.act = 0
 global.actmax = 0
+global.game_ever_started = false
 global.actsaved = 0
 global.savefile = 1
 
